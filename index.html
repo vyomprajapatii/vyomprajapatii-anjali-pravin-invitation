@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Probizo Digital Invitations — सस्नेह निमंत्रण</title>
+  <meta name="description" content="Probizo Digital Invitations — Explore interactive Marathi &amp; English wedding and engagement invitations: Anjali &amp; Pravin, Anajali &amp; Rupesh.">
+  <meta name="theme-color" content="#14193F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💍%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;700&family=Noto+Serif+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #14193F;
+      --navy2: #232A66;
+      --gold: #C9A24B;
+      --gold2: #F2DC9B;
+      --ivory: #FBF6EC;
+      --wine: #6E1F3A;
+      --emer: #1F4D45;
+      --ink: #26203A;
+      --disp: 'Cormorant Garamond', Georgia, serif;
+      --scr: 'Pinyon Script', cursive;
+      --body: 'Mukta', system-ui, sans-serif;
+      --dev: 'Noto Serif Devanagari', serif;
+      --goldg: linear-gradient(100deg, #B8892F, #F2DC9B 45%, #B8892F);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--body);
+      line-height: 1.65;
+      overflow-x: clip;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
+
+    .topnav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(20, 25, 63, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201, 162, 75, 0.28);
+      color: #fff;
+    }
+    .nav-inner {
+      width: min(1080px, 100% - 2rem);
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--disp);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold2);
+    }
+    .brand span { font-size: 1.15rem; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.85);
+      transition: background 0.25s, color 0.25s, transform 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(201, 162, 75, 0.2);
+      color: var(--gold2);
+    }
+    .nav-links a.active {
+      border: 1px solid rgba(201, 162, 75, 0.55);
+    }
+
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 50% 25%, #283174 0%, var(--navy) 65%, #0B0E26 100%);
+      color: #fff;
+      padding: clamp(4rem, 9vw, 6.5rem) 1.2rem clamp(4.5rem, 10vw, 7rem);
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 80%, rgba(201,162,75,0.12), transparent 45%),
+                  radial-gradient(circle at 80% 20%, rgba(232,180,184,0.12), transparent 45%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: min(760px, 100%);
+      margin-inline: auto;
+    }
+    .ganesh {
+      font-family: var(--dev);
+      color: var(--gold2);
+      font-size: 1.05rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.7rem;
+    }
+    .hero h1 {
+      font-family: var(--disp);
+      font-size: clamp(2.4rem, 6vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.12;
+      background: var(--goldg);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.85rem;
+    }
+    .hero p {
+      color: rgba(255, 255, 255, 0.84);
+      font-size: clamp(1rem, 2.2vw, 1.15rem);
+      max-width: 580px;
+      margin-inline: auto;
+      margin-bottom: 2rem;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.45rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      transition: transform 0.2s, box-shadow 0.25s, background 0.25s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold {
+      background: var(--goldg);
+      color: #1A1426;
+      box-shadow: 0 10px 26px rgba(201, 162, 75, 0.32);
+    }
+    .btn-outline {
+      border: 1px solid rgba(242, 220, 155, 0.5);
+      color: var(--gold2);
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .btn-outline:hover { background: rgba(201, 162, 75, 0.14); }
+
+    .section {
+      width: min(1040px, 100% - 2rem);
+      margin-inline: auto;
+      padding: clamp(3rem, 7vw, 4.8rem) 0;
+    }
+    .sec-head {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .sec-head h2 {
+      font-family: var(--dev);
+      font-size: clamp(1.75rem, 4.5vw, 2.5rem);
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+    .sec-head p { color: #6B6280; font-size: 0.98rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(201, 162, 75, 0.28);
+      box-shadow: 0 18px 42px rgba(20, 25, 63, 0.08);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.28s, box-shadow 0.28s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 24px 54px rgba(20, 25, 63, 0.14);
+    }
+    .card-banner {
+      position: relative;
+      padding: 2.2rem 1.5rem 1.8rem;
+      color: #fff;
+      text-align: center;
+    }
+    .card-banner.navy { background: linear-gradient(145deg, #14193F, #2B337A); }
+    .card-banner.wine { background: linear-gradient(145deg, #521329, #8C2748); }
+    .badge {
+      display: inline-block;
+      padding: 0.24rem 0.78rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(242, 220, 155, 0.18);
+      color: var(--gold2);
+      border: 1px solid rgba(242, 220, 155, 0.4);
+      margin-bottom: 0.85rem;
+    }
+    .couple-script {
+      font-family: var(--scr);
+      font-size: clamp(2.2rem, 5vw, 2.8rem);
+      color: var(--gold2);
+      line-height: 1.15;
+    }
+    .couple-mr {
+      font-family: var(--dev);
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 0.2rem;
+    }
+    .card-body {
+      padding: 1.5rem 1.6rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      flex: 1;
+    }
+    .meta-row {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+      color: #443C5C;
+    }
+    .countdown-pill {
+      margin-top: 0.35rem;
+      padding: 0.55rem 0.9rem;
+      border-radius: 12px;
+      background: #FBF6EC;
+      border: 1px dashed rgba(201, 162, 75, 0.55);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--wine);
+      text-align: center;
+    }
+    .card-actions {
+      margin-top: auto;
+      padding-top: 0.85rem;
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .card-actions .btn {
+      flex: 1;
+      min-width: 140px;
+      padding: 0.65rem 1rem;
+      font-size: 0.92rem;
+    }
+    .btn-dark { background: var(--navy); color: var(--gold2); }
+    .btn-light {
+      background: #F4EFE4;
+      color: var(--navy);
+      border: 1px solid rgba(20, 25, 63, 0.14);
+    }
+
+    .features {
+      background: #fff;
+      border-top: 1px solid rgba(201, 162, 75, 0.22);
+      border-bottom: 1px solid rgba(201, 162, 75, 0.22);
+      padding: 3rem 1.2rem;
+    }
+    .feat-grid {
+      width: min(1040px, 100% - 2rem);
+      margin-inline: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.4rem;
+      text-align: center;
+    }
+    .feat {
+      padding: 1.25rem;
+      border-radius: 16px;
+      background: var(--ivory);
+      border: 1px solid rgba(201, 162, 75, 0.2);
+    }
+    .feat-ico { font-size: 1.7rem; margin-bottom: 0.45rem; }
+    .feat h3 { font-family: var(--dev); font-size: 1.1rem; color: var(--navy); margin-bottom: 0.25rem; }
+    .feat p { font-size: 0.88rem; color: #5F5775; }
+
+    footer {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.78);
+      text-align: center;
+      padding: 2.2rem 1.2rem;
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--gold2); text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <nav class="topnav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html"><span>💍</span> Probizo Invitations</a>
+      <div class="nav-links">
+        <a href="./index.html" class="active">Home</a>
+        <a href="./AnjaliandPravin/index.html">Anjali &amp; Pravin</a>
+        <a href="./AnajaliandRupesh/index.html">Anajali &amp; Rupesh</a>
+        <a href="#features">Features</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="ganesh">॥ श्री गणेशाय नमः ॥</p>
+      <h1>Probizo Digital Invitations</h1>
+      <p>सस्नेह निमंत्रण — Interactive, mobile-first Marathi &amp; English celebration invitations with 3D reveal animations, live countdowns, Google Maps directions, calendar reminders, and instant RSVP.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="./AnjaliandPravin/index.html">Open Anjali &amp; Pravin 💍</a>
+        <a class="btn btn-outline" href="./AnajaliandRupesh/index.html">Open Anajali &amp; Rupesh ✨</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="invitations">
+      <div class="sec-head">
+        <h2>सर्व निमंत्रण पृष्ठे · All Invitations</h2>
+        <p>Select an invitation below to view the full interactive ceremony card</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-banner navy">
+            <span class="badge">Ring Ceremony · अंगठी समारंभ</span>
+            <div class="couple-script">Anjali &amp; Pravin</div>
+            <div class="couple-mr">अंजली आणि प्रवीण</div>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">📅 <span>Tuesday, 22 December 2026 · 11:00 AM</span></div>
+            <div class="meta-row">📍 <span>Mevad Bhavan, Udhana, Surat</span></div>
+            <div class="meta-row">👨‍👩‍👧‍👦 <span>समस्त जाधव परिवार (Jadhav Family)</span></div>
+            <div class="countdown-pill" data-countdown="2026-12-22T11:00:00+05:30">Calculating countdown…</div>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="./AnjaliandPravin/index.html">View Invitation →</a>
+              <a class="btn btn-light" href="./AnjaliandPravin/index.html#rsvp">RSVP</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-banner wine">
+            <span class="badge">Celebration · स्नेह निमंत्रण</span>
+            <div class="couple-script">Anajali &amp; Rupesh</div>
+            <div class="couple-mr">अंजली आणि रूपेश</div>
+          </div>
+          <div class="card-body">
+            <div class="meta-row">📅 <span>Sunday, 24 January 2027 · 11:30 AM</span></div>
+            <div class="meta-row">📍 <span>Surat, Gujarat</span></div>
+            <div class="meta-row">✨ <span>Interactive Invitation &amp; Blessings</span></div>
+            <div class="countdown-pill" data-countdown="2027-01-24T11:30:00+05:30">Calculating countdown…</div>
+            <div class="card-actions">
+              <a class="btn btn-dark" href="./AnajaliandRupesh/index.html">View Invitation →</a>
+              <a class="btn btn-light" href="./AnajaliandRupesh/index.html#rsvp">RSVP</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="sec-head">
+        <h2>Interactive Features</h2>
+        <p>Built for effortless sharing on WhatsApp and mobile devices</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="feat-ico">💍</div>
+          <h3>3D Reveal &amp; Music</h3>
+          <p>Animated opening gate with synthesized ambient chimes and toggleable audio.</p>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">🗓️</div>
+          <h3>Save to Calendar</h3>
+          <p>One-tap .ics calendar download and Google Calendar integration.</p>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">💌</div>
+          <h3>Instant RSVP</h3>
+          <p>Guests can confirm attendance, leave blessings, or RSVP via WhatsApp.</p>
+        </div>
+        <div class="feat">
+          <div class="feat-ico">📍</div>
+          <h3>Maps &amp; Contacts</h3>
+          <p>Direct Google Maps routing, address copy, and one-tap Call/WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Developed by <a href="https://probizo.kesug.com" target="_blank" rel="noopener noreferrer">Probizo</a> · <a href="./AnjaliandPravin/index.html">Anjali &amp; Pravin</a> · <a href="./AnajaliandRupesh/index.html">Anajali &amp; Rupesh</a></p>
+  </footer>
+
+  <script>
+    function updateCountdowns() {
+      document.querySelectorAll('[data-countdown]').forEach(el => {
+        const target = new Date(el.dataset.countdown).getTime();
+        const diff = Math.max(0, target - Date.now());
+        if (diff === 0) {
+          el.textContent = "🎉 Celebration Day!";
+          return;
+        }
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        el.textContent = `⏳ ${d}d ${h}h ${m}m remaining`;
+      });
+    }
+    updateCountdowns();
+    setInterval(updateCountdowns, 30000);
+  </script>
+</body>
+</html>
